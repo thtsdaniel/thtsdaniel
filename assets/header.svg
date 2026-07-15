@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Daniel Spatari - embedded operator and revenue-infrastructure builder">
+  <rect width="1200" height="300" rx="14" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#222222"/>
+  <g font-family="ui-monospace, 'SF Mono', 'Geist Mono', Menlo, monospace">
+    <text x="72" y="108" font-size="20" fill="#9ca3af" letter-spacing="2">$ whoami</text>
+    <text x="72" y="176" font-size="52" font-weight="700" fill="#f0f0f0" letter-spacing="-1"><tspan fill="#fb7185">&gt; </tspan>Daniel Spatari</text>
+    <text x="72" y="226" font-size="22" fill="#9ca3af">embedded operator &#183; revenue-infrastructure builder</text>
+    <text x="72" y="262" font-size="18" fill="#6b7280">18 &#183; Dubai &#183; building the systems founders never see</text>
+  </g>
+  <g font-family="ui-monospace, 'SF Mono', 'Geist Mono', Menlo, monospace">
+    <text x="1128" y="176" font-size="52" font-weight="700" fill="#fb7185" text-anchor="end">ds<tspan fill="#fb7185" opacity="0.5">_</tspan></text>
+  </g>
+</svg>
